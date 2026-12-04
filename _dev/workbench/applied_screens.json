@@ -1,0 +1,91 @@
+[
+ {
+  "original": "_dev/backups/service_computer_b_animated.gold_screen.mesh.json",
+  "out_json": "_dev/service_computer_src/service_computer_b_animated.mesh.json",
+  "archive": "jedi/apartment/service_computer_b_animated.mesh",
+  "passes": [
+   {
+    "material": "screen_a",
+    "screens": {
+     "all": "4x3_17_civil_blue_improved"
+    },
+    "drop_appearances": "_alt_screen"
+   },
+   {
+    "material": "screen",
+    "screens": {
+     "all": "2x1_02_custom_dexcar_01_small_modified"
+    }
+   }
+  ]
+ },
+ {
+  "original": "_dev/backups/fuse_box_module_02_a_fuses_animated.original.mesh.json",
+  "out_json": "_dev/mesh_json/fuse_box_module_02_a_fuses_animated.screens.mesh.json",
+  "archive": "jedi/apartment/fuse_box_module_02_a_fuses_animated.mesh",
+  "passes": [
+   {
+    "material": "x_screen",
+    "screens": {
+     "all": "4x3_04_hackerseq_4_3_01_improved"
+    }
+   }
+  ]
+ },
+ {
+  "original": "_dev/backups/server_entropy_a.original.mesh.json",
+  "out_json": "_dev/mesh_json/server_entropy_a_animated.screens.mesh.json",
+  "archive": "jedi/apartment/server_entropy_a_animated.mesh",
+  "passes": [
+   {
+    "material": "Screen_UI_default",
+    "screens": {
+     "all": "2x1_03_custom_dexcar_05_small"
+    },
+    "keep_appearances": "default"
+   }
+  ]
+ },
+ {
+  "original": "_dev/backups/arasaka_computing_unit_a.original.mesh.json",
+  "out_json": "_dev/mesh_json/arasaka_computing_unit_a_improved.screens.mesh.json",
+  "archive": "jedi/apartment/arasaka_computing_unit_a_improved.mesh",
+  "passes": [
+   {
+    "material": "z_font_01",
+    "screens": {
+     "all": "4x3_04_hackerseq_4_3_02"
+    },
+    "keep_appearances": "device"
+   },
+   {
+    "material": "z_font_01_copya_device",
+    "screens": {
+     "1": "2x1_03_custom_dexcar_05_alternative",
+     "2": "2x1_03_custom_dexcar_05_alternative",
+     "3": "2x1_03_custom_dexcar_05_small",
+     "4": "2x1_03_custom_dexcar_05_small",
+     "5": "2x1_03_custom_dexcar_05_alternative",
+     "6": "2x1_03_custom_dexcar_05_small",
+     "7": "2x1_03_custom_dexcar_05_alternative",
+     "8": "2x1_03_custom_dexcar_05_alternative",
+     "9": "2x1_03_custom_dexcar_05_small"
+    }
+   }
+  ]
+ },
+ {
+  "original": "_dev/backups/q108_cyberdeck_a_screen_a.original.mesh.json",
+  "out_json": "_dev/mesh_json/q108_cyberdeck_a_screen_a_improved.screens.mesh.json",
+  "archive": "jedi/apartment/q108_cyberdeck_a_screen_a_improved.mesh",
+  "passes": [
+   {
+    "material": "screen_material",
+    "screens": {
+     "all": "16x9_improved_cyberdeck"
+    },
+    "keep_appearances": "default,orange"
+   }
+  ]
+ }
+]

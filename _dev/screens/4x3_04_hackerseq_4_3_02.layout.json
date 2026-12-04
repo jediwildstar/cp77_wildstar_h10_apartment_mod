@@ -1,0 +1,65 @@
+{
+ "name": "04_hackerseq_4_3_02",
+ "kind": "4x3",
+ "image": "base/surfaces/textures/screens/generic/04_hackerseq_4_3_02.png",
+ "scroll": "base/surfaces/textures/screens/generic/masks/04_hackerseq_4_3_02_scroll.png",
+ "blink": "base/surfaces/textures/screens/generic/masks/04_hackerseq_4_3_02_blink.png",
+ "boxes": [
+  [
+   "red",
+   82,
+   209,
+   504,
+   320
+  ]
+ ],
+ "quads": [
+  [
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  [
+   0.080078125,
+   0.375,
+   0.4921875,
+   0.591796875,
+   0.001
+  ],
+  [
+   0.5009765625,
+   0.369140625,
+   0.9228515625,
+   0.599609375,
+   0.00075,
+   0.5
+  ]
+ ],
+ "speeds": [
+  0.148
+ ],
+ "dirs": [
+  "vertical"
+ ],
+ "box_blink_speeds": [
+  1.796
+ ],
+ "spots": [],
+ "spot_blink_speeds": [],
+ "conceals": [
+  [
+   513,
+   205,
+   945,
+   323
+  ]
+ ],
+ "conceal_periods": [
+  4.185
+ ],
+ "conceal_frames": 2,
+ "conceal_hidden": 1,
+ "still": []
+}

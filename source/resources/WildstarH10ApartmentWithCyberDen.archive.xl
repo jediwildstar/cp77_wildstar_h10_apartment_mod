@@ -1,0 +1,18 @@
+localization:
+  subtitles:
+    en-us: jedi\nif\localization\en-us\icetub_subtitle_map.json
+  onscreens:
+    en-us: jedi\nif\localization\en-us\onscreens.json
+quest:
+  phases:
+    - path: jedi\h10\quest\h10_cyberden.questphase
+      parent: cyberpunk2077.quest
+streaming:
+  sectors:
+    # V's flat entrance door (#q001_door_v_flat): only its look changes, it stays the vanilla quest door
+    - path: base\worlds\03_night_city\_compiled\default\exterior_-22_19_1_0.streamingsector
+      expectedNodes: 853
+      nodeMutations:
+        - index: 288
+          type: worldEntityNode
+          appearanceName: doors_single_neomilitary_n_frameless

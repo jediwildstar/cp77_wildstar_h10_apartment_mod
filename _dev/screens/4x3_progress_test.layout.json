@@ -1,0 +1,45 @@
+{
+ "name": "progress_test",
+ "kind": "4x3",
+ "image": "base/surfaces/textures/screens/generic/04_hackerseq_4_3_01_improved.png",
+ "scroll": "jedi/screens/_tests/progress_test_scroll.png",
+ "blink": null,
+ "boxes": [
+  [
+   "magenta",
+   342,
+   66,
+   1008,
+   100
+  ]
+ ],
+ "quads": [
+  [
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  [
+   0.333984375,
+   0.8046875,
+   0.984375,
+   0.87109375,
+   0.001,
+   0.03125
+  ]
+ ],
+ "speeds": [
+  0.1441
+ ],
+ "dirs": [
+  "progress"
+ ],
+ "box_blink_speeds": [
+  2.227
+ ],
+ "spots": [],
+ "spot_blink_speeds": [],
+ "still": []
+}

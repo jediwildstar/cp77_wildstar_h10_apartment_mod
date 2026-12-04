@@ -1,0 +1,100 @@
+{
+ "name": "03_custom_dexcar_05_alternative",
+ "kind": "2x1",
+ "image": "base/surfaces/textures/screens/generic/03_custom_dexcar_05_alternative.png",
+ "scroll": "base/surfaces/textures/screens/generic/masks/03_custom_dexcar_05_alternative_scroll.png",
+ "blink": null,
+ "boxes": [
+  [
+   "red",
+   21,
+   99,
+   892,
+   470
+  ],
+  [
+   "magenta",
+   909,
+   136,
+   989,
+   467
+  ]
+ ],
+ "quads": [
+  [
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  [
+   0.0205078125,
+   0.08203125,
+   0.87109375,
+   0.806640625,
+   0.001
+  ],
+  [
+   0.8876953125,
+   0.087890625,
+   0.9658203125,
+   0.734375,
+   0.001,
+   0.125
+  ],
+  [
+   0.201171875,
+   0.748046875,
+   0.87109375,
+   0.806640625,
+   0.0015
+  ],
+  [
+   0.201171875,
+   0.525390625,
+   0.5791015625,
+   0.748046875,
+   0.0015
+  ]
+ ],
+ "speeds": [
+  0.217,
+  0.142
+ ],
+ "dirs": [
+  "vertical",
+  "progress"
+ ],
+ "box_blink_speeds": [
+  2.707,
+  1.051
+ ],
+ "spots": [],
+ "spot_blink_speeds": [],
+ "conceals": [],
+ "conceal_periods": [],
+ "conceal_frames": 2,
+ "conceal_hidden": 1,
+ "opts": {
+  "progress_frames": 8,
+  "progress_hold": 0.125,
+  "progress_empty": 1
+ },
+ "still": [
+  [
+   1,
+   206,
+   99,
+   892,
+   129
+  ],
+  [
+   1,
+   206,
+   129,
+   593,
+   243
+  ]
+ ]
+}

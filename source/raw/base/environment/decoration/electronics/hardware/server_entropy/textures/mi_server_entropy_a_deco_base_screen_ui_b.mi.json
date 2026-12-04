@@ -1,0 +1,68 @@
+{
+  "Header": {
+    "WolvenKitVersion": "10.0.0-beta.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2500,
+    "ExportedDateTime": "2026-11-18T08:53:02.4838405Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "F:\\Projetos\\_personal\\mods\\WildstarH10ApartmentWithCyberDen\\source\\archive\\base\\environment\\decoration\\electronics\\hardware\\server_entropy\\textures\\mi_server_entropy_a_deco_base_screen_ui_b.mi"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "CMaterialInstance",
+      "audioTag": {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "None"
+      },
+      "baseMaterial": {
+        "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "base\\fx\\shaders\\parallaxscreen_transparent.mt"
+        },
+        "Flags": "Default"
+      },
+      "cookingPlatform": "PLATFORM_PC",
+      "enableMask": 0,
+      "metadata": null,
+      "resourceVersion": 4,
+      "values": [
+        {
+          "$type": "rRef:ITexture",
+          "ParalaxTexture": {
+            "DepotPath": {
+              "$type": "ResourcePath",
+              "$storage": "string",
+              "$value": "base\\surfaces\\textures\\screens\\generic\\03_custom_dexcar_05_small.xbm"
+            },
+            "Flags": "Default"
+          }
+        },
+        {
+          "$type": "Vector4",
+          "TexHSVControl": {
+            "$type": "Vector4",
+            "W": 0,
+            "X": 1,
+            "Y": 1,
+            "Z": 1
+          }
+        },
+        {
+          "$type": "Vector4",
+          "ImageScale": {
+            "$type": "Vector4",
+            "W": 0,
+            "X": 1,
+            "Y": 2,
+            "Z": 0
+          }
+        }
+      ]
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,2972 @@
+{
+ "Header": {
+  "WolvenKitVersion": "10.0.0-beta.1",
+  "WKitJsonVersion": "0.0.9",
+  "GameVersion": 2500,
+  "ExportedDateTime": "2026-11-18T22:35:38.6086501Z",
+  "DataType": "CR2W",
+  "ArchiveFileName": "jedi\\screens\\2x1\\q110_maglev_wide_01.mesh"
+ },
+ "Data": {
+  "Version": 195,
+  "BuildVersion": 1036,
+  "RootChunk": {
+   "$type": "CMesh",
+   "appearances": [
+    {
+     "HandleId": "0",
+     "Data": {
+      "$type": "meshMeshAppearance",
+      "chunkMaterials": [
+       {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "screen_base"
+       },
+       {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "box_1"
+       },
+       {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "box_2"
+       },
+       {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "box_3"
+       },
+       {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "box_4"
+       },
+       {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "box_5"
+       },
+       {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "box_6"
+       },
+       {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "box_7"
+       },
+       {
+        "$type": "CName",
+        "$storage": "string",
+        "$value": "blink_1"
+       }
+      ],
+      "name": {
+       "$type": "CName",
+       "$storage": "string",
+       "$value": "default"
+      },
+      "tags": []
+     }
+    }
+   ],
+   "boneNames": [],
+   "boneRigMatrices": [],
+   "boneVertexEpsilons": [],
+   "boundingBox": {
+    "$type": "Box",
+    "Max": {
+     "$type": "Vector4",
+     "W": 1,
+     "X": 0.0009999990444616528,
+     "Y": 0.24507324399999986,
+     "Z": 0.12253625181632385
+    },
+    "Min": {
+     "$type": "Vector4",
+     "W": 1,
+     "X": -2.3211376454994354e-17,
+     "Y": -0.24508072327011943,
+     "Z": -0.12254048870391501
+    }
+   },
+   "castGlobalShadowsCachedInCook": 1,
+   "castLocalShadowsCachedInCook": 1,
+   "castsRayTracedShadowsFromOriginalGeometry": 1,
+   "consoleBias": 0,
+   "constrainAutoHideDistanceToTerrainHeightMap": 0,
+   "cookingPlatform": "PLATFORM_PC",
+   "externalMaterials": [],
+   "floatTrackNames": [],
+   "forceLoadAllAppearances": 0,
+   "geometryHash": "0",
+   "inplaceResources": [],
+   "isPlayerShadowMesh": 0,
+   "isShadowMesh": 0,
+   "localMaterialBuffer": {
+    "$type": "meshMeshMaterialBuffer",
+    "materials": [
+     {
+      "$type": "CMaterialInstance",
+      "audioTag": {
+       "$type": "CName",
+       "$storage": "string",
+       "$value": "None"
+      },
+      "baseMaterial": {
+       "DepotPath": {
+        "$type": "ResourcePath",
+        "$storage": "string",
+        "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+       },
+       "Flags": "Default"
+      },
+      "cookingPlatform": "PLATFORM_None",
+      "enableMask": 0,
+      "metadata": null,
+      "resourceVersion": 4,
+      "values": [
+       {
+        "$type": "rRef:ITexture",
+        "ParalaxTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "base\\surfaces\\textures\\screens\\generic\\q110_maglev_wide_01.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "Float",
+        "ImageScale": 1.0
+       }
+      ]
+     },
+     {
+      "$type": "CMaterialInstance",
+      "audioTag": {
+       "$type": "CName",
+       "$storage": "string",
+       "$value": "None"
+      },
+      "baseMaterial": {
+       "DepotPath": {
+        "$type": "ResourcePath",
+        "$storage": "string",
+        "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+       },
+       "Flags": "Default"
+      },
+      "cookingPlatform": "PLATFORM_None",
+      "enableMask": 0,
+      "metadata": null,
+      "resourceVersion": 4,
+      "values": [
+       {
+        "$type": "rRef:ITexture",
+        "ParalaxTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\q110_maglev_wide_01\\box1.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "rRef:ITexture",
+        "ScrollMaskTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "Float",
+        "ScrollVerticalOrHorizontal": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint1": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight1": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed1": 0.083
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor1": 100.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint2": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight2": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed2": 0.083
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor2": 100.0
+       },
+       {
+        "$type": "Float",
+        "ImageScale": 1.0
+       }
+      ]
+     },
+     {
+      "$type": "CMaterialInstance",
+      "audioTag": {
+       "$type": "CName",
+       "$storage": "string",
+       "$value": "None"
+      },
+      "baseMaterial": {
+       "DepotPath": {
+        "$type": "ResourcePath",
+        "$storage": "string",
+        "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+       },
+       "Flags": "Default"
+      },
+      "cookingPlatform": "PLATFORM_None",
+      "enableMask": 0,
+      "metadata": null,
+      "resourceVersion": 4,
+      "values": [
+       {
+        "$type": "rRef:ITexture",
+        "ParalaxTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\q110_maglev_wide_01\\box2.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "rRef:ITexture",
+        "ScrollMaskTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "Float",
+        "ScrollVerticalOrHorizontal": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint1": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight1": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed1": 0.198
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor1": 100.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint2": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight2": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed2": 0.198
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor2": 100.0
+       },
+       {
+        "$type": "Float",
+        "ImageScale": 1.0
+       }
+      ]
+     },
+     {
+      "$type": "CMaterialInstance",
+      "audioTag": {
+       "$type": "CName",
+       "$storage": "string",
+       "$value": "None"
+      },
+      "baseMaterial": {
+       "DepotPath": {
+        "$type": "ResourcePath",
+        "$storage": "string",
+        "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+       },
+       "Flags": "Default"
+      },
+      "cookingPlatform": "PLATFORM_None",
+      "enableMask": 0,
+      "metadata": null,
+      "resourceVersion": 4,
+      "values": [
+       {
+        "$type": "rRef:ITexture",
+        "ParalaxTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\q110_maglev_wide_01\\box3.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "rRef:ITexture",
+        "ScrollMaskTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "Float",
+        "ScrollVerticalOrHorizontal": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint1": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight1": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed1": 0.199
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor1": 100.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint2": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight2": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed2": 0.199
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor2": 100.0
+       },
+       {
+        "$type": "Float",
+        "ImageScale": 1.0
+       }
+      ]
+     },
+     {
+      "$type": "CMaterialInstance",
+      "audioTag": {
+       "$type": "CName",
+       "$storage": "string",
+       "$value": "None"
+      },
+      "baseMaterial": {
+       "DepotPath": {
+        "$type": "ResourcePath",
+        "$storage": "string",
+        "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+       },
+       "Flags": "Default"
+      },
+      "cookingPlatform": "PLATFORM_None",
+      "enableMask": 0,
+      "metadata": null,
+      "resourceVersion": 4,
+      "values": [
+       {
+        "$type": "rRef:ITexture",
+        "ParalaxTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\q110_maglev_wide_01\\box4.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "rRef:ITexture",
+        "ScrollMaskTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "Float",
+        "ScrollVerticalOrHorizontal": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint1": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight1": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed1": 0.16
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor1": 100.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint2": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight2": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed2": 0.16
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor2": 100.0
+       },
+       {
+        "$type": "Float",
+        "ImageScale": 1.0
+       }
+      ]
+     },
+     {
+      "$type": "CMaterialInstance",
+      "audioTag": {
+       "$type": "CName",
+       "$storage": "string",
+       "$value": "None"
+      },
+      "baseMaterial": {
+       "DepotPath": {
+        "$type": "ResourcePath",
+        "$storage": "string",
+        "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+       },
+       "Flags": "Default"
+      },
+      "cookingPlatform": "PLATFORM_None",
+      "enableMask": 0,
+      "metadata": null,
+      "resourceVersion": 4,
+      "values": [
+       {
+        "$type": "rRef:ITexture",
+        "ParalaxTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\q110_maglev_wide_01\\box5.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "rRef:ITexture",
+        "ScrollMaskTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "Float",
+        "ScrollVerticalOrHorizontal": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint1": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight1": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed1": 0.103
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor1": 100.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint2": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight2": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed2": 0.103
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor2": 100.0
+       },
+       {
+        "$type": "Float",
+        "ImageScale": 1.0
+       }
+      ]
+     },
+     {
+      "$type": "CMaterialInstance",
+      "audioTag": {
+       "$type": "CName",
+       "$storage": "string",
+       "$value": "None"
+      },
+      "baseMaterial": {
+       "DepotPath": {
+        "$type": "ResourcePath",
+        "$storage": "string",
+        "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+       },
+       "Flags": "Default"
+      },
+      "cookingPlatform": "PLATFORM_None",
+      "enableMask": 0,
+      "metadata": null,
+      "resourceVersion": 4,
+      "values": [
+       {
+        "$type": "rRef:ITexture",
+        "ParalaxTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\q110_maglev_wide_01\\box6.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "rRef:ITexture",
+        "ScrollMaskTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "Float",
+        "ScrollVerticalOrHorizontal": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint1": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight1": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed1": 0.16
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor1": 100.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint2": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight2": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed2": 0.16
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor2": 100.0
+       },
+       {
+        "$type": "Float",
+        "ImageScale": 1.0
+       }
+      ]
+     },
+     {
+      "$type": "CMaterialInstance",
+      "audioTag": {
+       "$type": "CName",
+       "$storage": "string",
+       "$value": "None"
+      },
+      "baseMaterial": {
+       "DepotPath": {
+        "$type": "ResourcePath",
+        "$storage": "string",
+        "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+       },
+       "Flags": "Default"
+      },
+      "cookingPlatform": "PLATFORM_None",
+      "enableMask": 0,
+      "metadata": null,
+      "resourceVersion": 4,
+      "values": [
+       {
+        "$type": "rRef:ITexture",
+        "ParalaxTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\q110_maglev_wide_01\\box7.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "rRef:ITexture",
+        "ScrollMaskTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "Float",
+        "ScrollVerticalOrHorizontal": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint1": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight1": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed1": 0.099
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor1": 100.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskStartPoint2": 0.0
+       },
+       {
+        "$type": "Float",
+        "ScrollMaskHeight2": 1.0
+       },
+       {
+        "$type": "Float",
+        "ScrollSpeed2": 0.099
+       },
+       {
+        "$type": "Float",
+        "ScrollStepFactor2": 100.0
+       },
+       {
+        "$type": "Float",
+        "ImageScale": 1.0
+       }
+      ]
+     },
+     {
+      "$type": "CMaterialInstance",
+      "audioTag": {
+       "$type": "CName",
+       "$storage": "string",
+       "$value": "None"
+      },
+      "baseMaterial": {
+       "DepotPath": {
+        "$type": "ResourcePath",
+        "$storage": "string",
+        "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+       },
+       "Flags": "Default"
+      },
+      "cookingPlatform": "PLATFORM_None",
+      "enableMask": 0,
+      "metadata": null,
+      "resourceVersion": 4,
+      "values": [
+       {
+        "$type": "rRef:ITexture",
+        "ParalaxTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\q110_maglev_wide_01\\spot1.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "Float",
+        "ImageScale": 1.0
+       },
+       {
+        "$type": "rRef:ITexture",
+        "BlinkingMaskTexture": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\screens\\q110_maglev_wide_01\\spot1_blink.xbm"
+         },
+         "Flags": "Default"
+        }
+       },
+       {
+        "$type": "Float",
+        "BlinkingSpeed": 1.192
+       }
+      ]
+     }
+    ],
+    "rawData": {
+     "BufferId": "0",
+     "Flags": 7471104,
+     "Type": "WolvenKit.RED4.Archive.Buffer.CR2WList, WolvenKit.RED4, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null",
+     "Data": {
+      "Files": [
+       {
+        "Version": 195,
+        "BuildVersion": 0,
+        "RootChunk": {
+         "$type": "CMaterialInstance",
+         "audioTag": {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "None"
+         },
+         "baseMaterial": {
+          "DepotPath": {
+           "$type": "ResourcePath",
+           "$storage": "string",
+           "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+          },
+          "Flags": "Default"
+         },
+         "cookingPlatform": "PLATFORM_None",
+         "enableMask": 0,
+         "metadata": null,
+         "resourceVersion": 4,
+         "values": [
+          {
+           "$type": "rRef:ITexture",
+           "ParalaxTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "base\\surfaces\\textures\\screens\\generic\\q110_maglev_wide_01.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "Float",
+           "ImageScale": 1.0
+          }
+         ]
+        },
+        "EmbeddedFiles": []
+       },
+       {
+        "Version": 195,
+        "BuildVersion": 0,
+        "RootChunk": {
+         "$type": "CMaterialInstance",
+         "audioTag": {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "None"
+         },
+         "baseMaterial": {
+          "DepotPath": {
+           "$type": "ResourcePath",
+           "$storage": "string",
+           "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+          },
+          "Flags": "Default"
+         },
+         "cookingPlatform": "PLATFORM_None",
+         "enableMask": 0,
+         "metadata": null,
+         "resourceVersion": 4,
+         "values": [
+          {
+           "$type": "rRef:ITexture",
+           "ParalaxTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\q110_maglev_wide_01\\box1.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "rRef:ITexture",
+           "ScrollMaskTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "Float",
+           "ScrollVerticalOrHorizontal": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint1": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight1": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed1": 0.083
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor1": 100.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint2": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight2": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed2": 0.083
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor2": 100.0
+          },
+          {
+           "$type": "Float",
+           "ImageScale": 1.0
+          }
+         ]
+        },
+        "EmbeddedFiles": []
+       },
+       {
+        "Version": 195,
+        "BuildVersion": 0,
+        "RootChunk": {
+         "$type": "CMaterialInstance",
+         "audioTag": {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "None"
+         },
+         "baseMaterial": {
+          "DepotPath": {
+           "$type": "ResourcePath",
+           "$storage": "string",
+           "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+          },
+          "Flags": "Default"
+         },
+         "cookingPlatform": "PLATFORM_None",
+         "enableMask": 0,
+         "metadata": null,
+         "resourceVersion": 4,
+         "values": [
+          {
+           "$type": "rRef:ITexture",
+           "ParalaxTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\q110_maglev_wide_01\\box2.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "rRef:ITexture",
+           "ScrollMaskTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "Float",
+           "ScrollVerticalOrHorizontal": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint1": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight1": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed1": 0.198
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor1": 100.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint2": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight2": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed2": 0.198
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor2": 100.0
+          },
+          {
+           "$type": "Float",
+           "ImageScale": 1.0
+          }
+         ]
+        },
+        "EmbeddedFiles": []
+       },
+       {
+        "Version": 195,
+        "BuildVersion": 0,
+        "RootChunk": {
+         "$type": "CMaterialInstance",
+         "audioTag": {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "None"
+         },
+         "baseMaterial": {
+          "DepotPath": {
+           "$type": "ResourcePath",
+           "$storage": "string",
+           "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+          },
+          "Flags": "Default"
+         },
+         "cookingPlatform": "PLATFORM_None",
+         "enableMask": 0,
+         "metadata": null,
+         "resourceVersion": 4,
+         "values": [
+          {
+           "$type": "rRef:ITexture",
+           "ParalaxTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\q110_maglev_wide_01\\box3.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "rRef:ITexture",
+           "ScrollMaskTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "Float",
+           "ScrollVerticalOrHorizontal": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint1": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight1": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed1": 0.199
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor1": 100.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint2": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight2": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed2": 0.199
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor2": 100.0
+          },
+          {
+           "$type": "Float",
+           "ImageScale": 1.0
+          }
+         ]
+        },
+        "EmbeddedFiles": []
+       },
+       {
+        "Version": 195,
+        "BuildVersion": 0,
+        "RootChunk": {
+         "$type": "CMaterialInstance",
+         "audioTag": {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "None"
+         },
+         "baseMaterial": {
+          "DepotPath": {
+           "$type": "ResourcePath",
+           "$storage": "string",
+           "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+          },
+          "Flags": "Default"
+         },
+         "cookingPlatform": "PLATFORM_None",
+         "enableMask": 0,
+         "metadata": null,
+         "resourceVersion": 4,
+         "values": [
+          {
+           "$type": "rRef:ITexture",
+           "ParalaxTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\q110_maglev_wide_01\\box4.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "rRef:ITexture",
+           "ScrollMaskTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "Float",
+           "ScrollVerticalOrHorizontal": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint1": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight1": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed1": 0.16
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor1": 100.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint2": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight2": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed2": 0.16
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor2": 100.0
+          },
+          {
+           "$type": "Float",
+           "ImageScale": 1.0
+          }
+         ]
+        },
+        "EmbeddedFiles": []
+       },
+       {
+        "Version": 195,
+        "BuildVersion": 0,
+        "RootChunk": {
+         "$type": "CMaterialInstance",
+         "audioTag": {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "None"
+         },
+         "baseMaterial": {
+          "DepotPath": {
+           "$type": "ResourcePath",
+           "$storage": "string",
+           "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+          },
+          "Flags": "Default"
+         },
+         "cookingPlatform": "PLATFORM_None",
+         "enableMask": 0,
+         "metadata": null,
+         "resourceVersion": 4,
+         "values": [
+          {
+           "$type": "rRef:ITexture",
+           "ParalaxTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\q110_maglev_wide_01\\box5.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "rRef:ITexture",
+           "ScrollMaskTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "Float",
+           "ScrollVerticalOrHorizontal": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint1": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight1": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed1": 0.103
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor1": 100.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint2": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight2": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed2": 0.103
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor2": 100.0
+          },
+          {
+           "$type": "Float",
+           "ImageScale": 1.0
+          }
+         ]
+        },
+        "EmbeddedFiles": []
+       },
+       {
+        "Version": 195,
+        "BuildVersion": 0,
+        "RootChunk": {
+         "$type": "CMaterialInstance",
+         "audioTag": {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "None"
+         },
+         "baseMaterial": {
+          "DepotPath": {
+           "$type": "ResourcePath",
+           "$storage": "string",
+           "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+          },
+          "Flags": "Default"
+         },
+         "cookingPlatform": "PLATFORM_None",
+         "enableMask": 0,
+         "metadata": null,
+         "resourceVersion": 4,
+         "values": [
+          {
+           "$type": "rRef:ITexture",
+           "ParalaxTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\q110_maglev_wide_01\\box6.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "rRef:ITexture",
+           "ScrollMaskTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "Float",
+           "ScrollVerticalOrHorizontal": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint1": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight1": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed1": 0.16
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor1": 100.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint2": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight2": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed2": 0.16
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor2": 100.0
+          },
+          {
+           "$type": "Float",
+           "ImageScale": 1.0
+          }
+         ]
+        },
+        "EmbeddedFiles": []
+       },
+       {
+        "Version": 195,
+        "BuildVersion": 0,
+        "RootChunk": {
+         "$type": "CMaterialInstance",
+         "audioTag": {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "None"
+         },
+         "baseMaterial": {
+          "DepotPath": {
+           "$type": "ResourcePath",
+           "$storage": "string",
+           "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+          },
+          "Flags": "Default"
+         },
+         "cookingPlatform": "PLATFORM_None",
+         "enableMask": 0,
+         "metadata": null,
+         "resourceVersion": 4,
+         "values": [
+          {
+           "$type": "rRef:ITexture",
+           "ParalaxTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\q110_maglev_wide_01\\box7.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "rRef:ITexture",
+           "ScrollMaskTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\_common\\scroll_full_red.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "Float",
+           "ScrollVerticalOrHorizontal": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint1": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight1": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed1": 0.099
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor1": 100.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskStartPoint2": 0.0
+          },
+          {
+           "$type": "Float",
+           "ScrollMaskHeight2": 1.0
+          },
+          {
+           "$type": "Float",
+           "ScrollSpeed2": 0.099
+          },
+          {
+           "$type": "Float",
+           "ScrollStepFactor2": 100.0
+          },
+          {
+           "$type": "Float",
+           "ImageScale": 1.0
+          }
+         ]
+        },
+        "EmbeddedFiles": []
+       },
+       {
+        "Version": 195,
+        "BuildVersion": 0,
+        "RootChunk": {
+         "$type": "CMaterialInstance",
+         "audioTag": {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "None"
+         },
+         "baseMaterial": {
+          "DepotPath": {
+           "$type": "ResourcePath",
+           "$storage": "string",
+           "$value": "base\\materials\\screen\\screen_fluff_fullcolor.mi"
+          },
+          "Flags": "Default"
+         },
+         "cookingPlatform": "PLATFORM_None",
+         "enableMask": 0,
+         "metadata": null,
+         "resourceVersion": 4,
+         "values": [
+          {
+           "$type": "rRef:ITexture",
+           "ParalaxTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\q110_maglev_wide_01\\spot1.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "Float",
+           "ImageScale": 1.0
+          },
+          {
+           "$type": "rRef:ITexture",
+           "BlinkingMaskTexture": {
+            "DepotPath": {
+             "$type": "ResourcePath",
+             "$storage": "string",
+             "$value": "jedi\\screens\\q110_maglev_wide_01\\spot1_blink.xbm"
+            },
+            "Flags": "Default"
+           }
+          },
+          {
+           "$type": "Float",
+           "BlinkingSpeed": 1.192
+          }
+         ]
+        },
+        "EmbeddedFiles": []
+       }
+      ]
+     }
+    },
+    "rawDataHeaders": [
+     {
+      "$type": "meshLocalMaterialHeader",
+      "offset": 1759,
+      "size": 522
+     },
+     {
+      "$type": "meshLocalMaterialHeader",
+      "offset": 1759,
+      "size": 522
+     },
+     {
+      "$type": "meshLocalMaterialHeader",
+      "offset": 1759,
+      "size": 522
+     },
+     {
+      "$type": "meshLocalMaterialHeader",
+      "offset": 1759,
+      "size": 522
+     },
+     {
+      "$type": "meshLocalMaterialHeader",
+      "offset": 1759,
+      "size": 522
+     },
+     {
+      "$type": "meshLocalMaterialHeader",
+      "offset": 1759,
+      "size": 522
+     },
+     {
+      "$type": "meshLocalMaterialHeader",
+      "offset": 1759,
+      "size": 522
+     },
+     {
+      "$type": "meshLocalMaterialHeader",
+      "offset": 1759,
+      "size": 522
+     },
+     {
+      "$type": "meshLocalMaterialHeader",
+      "offset": 1759,
+      "size": 522
+     }
+    ]
+   },
+   "localMaterialInstances": [],
+   "lodBoneMask": [],
+   "lodLevelInfo": [
+    0
+   ],
+   "materialEntries": [
+    {
+     "$type": "CMeshMaterialEntry",
+     "index": 0,
+     "isLocalInstance": 1,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "screen_base"
+     }
+    },
+    {
+     "$type": "CMeshMaterialEntry",
+     "index": 1,
+     "isLocalInstance": 1,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "box_1"
+     }
+    },
+    {
+     "$type": "CMeshMaterialEntry",
+     "index": 2,
+     "isLocalInstance": 1,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "box_2"
+     }
+    },
+    {
+     "$type": "CMeshMaterialEntry",
+     "index": 3,
+     "isLocalInstance": 1,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "box_3"
+     }
+    },
+    {
+     "$type": "CMeshMaterialEntry",
+     "index": 4,
+     "isLocalInstance": 1,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "box_4"
+     }
+    },
+    {
+     "$type": "CMeshMaterialEntry",
+     "index": 5,
+     "isLocalInstance": 1,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "box_5"
+     }
+    },
+    {
+     "$type": "CMeshMaterialEntry",
+     "index": 6,
+     "isLocalInstance": 1,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "box_6"
+     }
+    },
+    {
+     "$type": "CMeshMaterialEntry",
+     "index": 7,
+     "isLocalInstance": 1,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "box_7"
+     }
+    },
+    {
+     "$type": "CMeshMaterialEntry",
+     "index": 8,
+     "isLocalInstance": 1,
+     "name": {
+      "$type": "CName",
+      "$storage": "string",
+      "$value": "blink_1"
+     }
+    }
+   ],
+   "objectType": "ROT_Static",
+   "parameters": [],
+   "preloadExternalMaterials": [],
+   "preloadLocalMaterialInstances": [],
+   "renderResourceBlob": {
+    "HandleId": "1",
+    "Data": {
+     "$type": "rendRenderMeshBlob",
+     "header": {
+      "$type": "rendRenderMeshBlobHeader",
+      "bonePositions": [],
+      "customData": [],
+      "customDataElemStride": 0,
+      "dataProcessing": 1,
+      "indexBufferOffset": 1024,
+      "indexBufferSize": 108,
+      "opacityMicromaps": [],
+      "quantizationOffset": {
+       "$type": "Vector4",
+       "W": 1,
+       "X": 0.0004999995222308148,
+       "Y": -3.7396350597851402e-06,
+       "Z": -2.118443795579017e-06
+      },
+      "quantizationScale": {
+       "$type": "Vector4",
+       "W": 0,
+       "X": 0.000499999522230838,
+       "Y": 0.24507698363505964,
+       "Z": 0.12253837026011943
+      },
+      "renderChunkInfos": [
+       {
+        "$type": "rendChunk",
+        "baseRenderMask": 4103,
+        "chunkIndices": {
+         "$type": "rendIndexBufferChunk",
+         "pe": "IBCT_IndexUShort",
+         "teOffset": 0
+        },
+        "chunkVertices": {
+         "$type": "rendVertexBufferChunk",
+         "byteOffsets": {
+          "Elements": [
+           0,
+           32,
+           48,
+           80,
+           0
+          ]
+         },
+         "vertexLayout": {
+          "$type": "GpuWrapApiVertexLayoutDesc",
+          "elements": {
+           "Elements": [
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 0,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Short4N",
+             "usage": "PS_Position",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 1,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Normal",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Tangent",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Color",
+             "usage": "PS_Color",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_UShort2",
+             "usage": "PS_DestructionIndices",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float1",
+             "usage": "PS_MultilayerPaint",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 2
+            }
+           ]
+          },
+          "hash": 889811577,
+          "slotMask": 159,
+          "slotStrides": {
+           "Elements": [
+            8,
+            4,
+            8,
+            8,
+            8,
+            0,
+            0,
+            48
+           ]
+          }
+         }
+        },
+        "lodMask": 1,
+        "materialId": [],
+        "mergedRenderMask": 4103,
+        "numIndices": 6,
+        "numVertices": 4,
+        "renderMask": "MCF_RenderInScene, MCF_RenderInShadows",
+        "vertexFactory": 2
+       },
+       {
+        "$type": "rendChunk",
+        "baseRenderMask": 4103,
+        "chunkIndices": {
+         "$type": "rendIndexBufferChunk",
+         "pe": "IBCT_IndexUShort",
+         "teOffset": 12
+        },
+        "chunkVertices": {
+         "$type": "rendVertexBufferChunk",
+         "byteOffsets": {
+          "Elements": [
+           112,
+           144,
+           160,
+           192,
+           0
+          ]
+         },
+         "vertexLayout": {
+          "$type": "GpuWrapApiVertexLayoutDesc",
+          "elements": {
+           "Elements": [
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 0,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Short4N",
+             "usage": "PS_Position",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 1,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Normal",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Tangent",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Color",
+             "usage": "PS_Color",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_UShort2",
+             "usage": "PS_DestructionIndices",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float1",
+             "usage": "PS_MultilayerPaint",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 2
+            }
+           ]
+          },
+          "hash": 889811577,
+          "slotMask": 159,
+          "slotStrides": {
+           "Elements": [
+            8,
+            4,
+            8,
+            8,
+            8,
+            0,
+            0,
+            48
+           ]
+          }
+         }
+        },
+        "lodMask": 1,
+        "materialId": [],
+        "mergedRenderMask": 4103,
+        "numIndices": 6,
+        "numVertices": 4,
+        "renderMask": "MCF_RenderInScene",
+        "vertexFactory": 2
+       },
+       {
+        "$type": "rendChunk",
+        "baseRenderMask": 4103,
+        "chunkIndices": {
+         "$type": "rendIndexBufferChunk",
+         "pe": "IBCT_IndexUShort",
+         "teOffset": 24
+        },
+        "chunkVertices": {
+         "$type": "rendVertexBufferChunk",
+         "byteOffsets": {
+          "Elements": [
+           224,
+           256,
+           272,
+           304,
+           0
+          ]
+         },
+         "vertexLayout": {
+          "$type": "GpuWrapApiVertexLayoutDesc",
+          "elements": {
+           "Elements": [
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 0,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Short4N",
+             "usage": "PS_Position",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 1,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Normal",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Tangent",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Color",
+             "usage": "PS_Color",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_UShort2",
+             "usage": "PS_DestructionIndices",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float1",
+             "usage": "PS_MultilayerPaint",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 2
+            }
+           ]
+          },
+          "hash": 889811577,
+          "slotMask": 159,
+          "slotStrides": {
+           "Elements": [
+            8,
+            4,
+            8,
+            8,
+            8,
+            0,
+            0,
+            48
+           ]
+          }
+         }
+        },
+        "lodMask": 1,
+        "materialId": [],
+        "mergedRenderMask": 4103,
+        "numIndices": 6,
+        "numVertices": 4,
+        "renderMask": "MCF_RenderInScene",
+        "vertexFactory": 2
+       },
+       {
+        "$type": "rendChunk",
+        "baseRenderMask": 4103,
+        "chunkIndices": {
+         "$type": "rendIndexBufferChunk",
+         "pe": "IBCT_IndexUShort",
+         "teOffset": 36
+        },
+        "chunkVertices": {
+         "$type": "rendVertexBufferChunk",
+         "byteOffsets": {
+          "Elements": [
+           336,
+           368,
+           384,
+           416,
+           0
+          ]
+         },
+         "vertexLayout": {
+          "$type": "GpuWrapApiVertexLayoutDesc",
+          "elements": {
+           "Elements": [
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 0,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Short4N",
+             "usage": "PS_Position",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 1,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Normal",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Tangent",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Color",
+             "usage": "PS_Color",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_UShort2",
+             "usage": "PS_DestructionIndices",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float1",
+             "usage": "PS_MultilayerPaint",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 2
+            }
+           ]
+          },
+          "hash": 889811577,
+          "slotMask": 159,
+          "slotStrides": {
+           "Elements": [
+            8,
+            4,
+            8,
+            8,
+            8,
+            0,
+            0,
+            48
+           ]
+          }
+         }
+        },
+        "lodMask": 1,
+        "materialId": [],
+        "mergedRenderMask": 4103,
+        "numIndices": 6,
+        "numVertices": 4,
+        "renderMask": "MCF_RenderInScene",
+        "vertexFactory": 2
+       },
+       {
+        "$type": "rendChunk",
+        "baseRenderMask": 4103,
+        "chunkIndices": {
+         "$type": "rendIndexBufferChunk",
+         "pe": "IBCT_IndexUShort",
+         "teOffset": 48
+        },
+        "chunkVertices": {
+         "$type": "rendVertexBufferChunk",
+         "byteOffsets": {
+          "Elements": [
+           448,
+           480,
+           496,
+           528,
+           0
+          ]
+         },
+         "vertexLayout": {
+          "$type": "GpuWrapApiVertexLayoutDesc",
+          "elements": {
+           "Elements": [
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 0,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Short4N",
+             "usage": "PS_Position",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 1,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Normal",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Tangent",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Color",
+             "usage": "PS_Color",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_UShort2",
+             "usage": "PS_DestructionIndices",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float1",
+             "usage": "PS_MultilayerPaint",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 2
+            }
+           ]
+          },
+          "hash": 889811577,
+          "slotMask": 159,
+          "slotStrides": {
+           "Elements": [
+            8,
+            4,
+            8,
+            8,
+            8,
+            0,
+            0,
+            48
+           ]
+          }
+         }
+        },
+        "lodMask": 1,
+        "materialId": [],
+        "mergedRenderMask": 4103,
+        "numIndices": 6,
+        "numVertices": 4,
+        "renderMask": "MCF_RenderInScene",
+        "vertexFactory": 2
+       },
+       {
+        "$type": "rendChunk",
+        "baseRenderMask": 4103,
+        "chunkIndices": {
+         "$type": "rendIndexBufferChunk",
+         "pe": "IBCT_IndexUShort",
+         "teOffset": 60
+        },
+        "chunkVertices": {
+         "$type": "rendVertexBufferChunk",
+         "byteOffsets": {
+          "Elements": [
+           560,
+           592,
+           608,
+           640,
+           0
+          ]
+         },
+         "vertexLayout": {
+          "$type": "GpuWrapApiVertexLayoutDesc",
+          "elements": {
+           "Elements": [
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 0,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Short4N",
+             "usage": "PS_Position",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 1,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Normal",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Tangent",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Color",
+             "usage": "PS_Color",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_UShort2",
+             "usage": "PS_DestructionIndices",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float1",
+             "usage": "PS_MultilayerPaint",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 2
+            }
+           ]
+          },
+          "hash": 889811577,
+          "slotMask": 159,
+          "slotStrides": {
+           "Elements": [
+            8,
+            4,
+            8,
+            8,
+            8,
+            0,
+            0,
+            48
+           ]
+          }
+         }
+        },
+        "lodMask": 1,
+        "materialId": [],
+        "mergedRenderMask": 4103,
+        "numIndices": 6,
+        "numVertices": 4,
+        "renderMask": "MCF_RenderInScene",
+        "vertexFactory": 2
+       },
+       {
+        "$type": "rendChunk",
+        "baseRenderMask": 4103,
+        "chunkIndices": {
+         "$type": "rendIndexBufferChunk",
+         "pe": "IBCT_IndexUShort",
+         "teOffset": 72
+        },
+        "chunkVertices": {
+         "$type": "rendVertexBufferChunk",
+         "byteOffsets": {
+          "Elements": [
+           672,
+           704,
+           720,
+           752,
+           0
+          ]
+         },
+         "vertexLayout": {
+          "$type": "GpuWrapApiVertexLayoutDesc",
+          "elements": {
+           "Elements": [
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 0,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Short4N",
+             "usage": "PS_Position",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 1,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Normal",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Tangent",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Color",
+             "usage": "PS_Color",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_UShort2",
+             "usage": "PS_DestructionIndices",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float1",
+             "usage": "PS_MultilayerPaint",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 2
+            }
+           ]
+          },
+          "hash": 889811577,
+          "slotMask": 159,
+          "slotStrides": {
+           "Elements": [
+            8,
+            4,
+            8,
+            8,
+            8,
+            0,
+            0,
+            48
+           ]
+          }
+         }
+        },
+        "lodMask": 1,
+        "materialId": [],
+        "mergedRenderMask": 4103,
+        "numIndices": 6,
+        "numVertices": 4,
+        "renderMask": "MCF_RenderInScene",
+        "vertexFactory": 2
+       },
+       {
+        "$type": "rendChunk",
+        "baseRenderMask": 4103,
+        "chunkIndices": {
+         "$type": "rendIndexBufferChunk",
+         "pe": "IBCT_IndexUShort",
+         "teOffset": 84
+        },
+        "chunkVertices": {
+         "$type": "rendVertexBufferChunk",
+         "byteOffsets": {
+          "Elements": [
+           784,
+           816,
+           832,
+           864,
+           0
+          ]
+         },
+         "vertexLayout": {
+          "$type": "GpuWrapApiVertexLayoutDesc",
+          "elements": {
+           "Elements": [
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 0,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Short4N",
+             "usage": "PS_Position",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 1,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Normal",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Tangent",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Color",
+             "usage": "PS_Color",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_UShort2",
+             "usage": "PS_DestructionIndices",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float1",
+             "usage": "PS_MultilayerPaint",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 2
+            }
+           ]
+          },
+          "hash": 889811577,
+          "slotMask": 159,
+          "slotStrides": {
+           "Elements": [
+            8,
+            4,
+            8,
+            8,
+            8,
+            0,
+            0,
+            48
+           ]
+          }
+         }
+        },
+        "lodMask": 1,
+        "materialId": [],
+        "mergedRenderMask": 4103,
+        "numIndices": 6,
+        "numVertices": 4,
+        "renderMask": "MCF_RenderInScene",
+        "vertexFactory": 2
+       },
+       {
+        "$type": "rendChunk",
+        "baseRenderMask": 4103,
+        "chunkIndices": {
+         "$type": "rendIndexBufferChunk",
+         "pe": "IBCT_IndexUShort",
+         "teOffset": 96
+        },
+        "chunkVertices": {
+         "$type": "rendVertexBufferChunk",
+         "byteOffsets": {
+          "Elements": [
+           896,
+           928,
+           944,
+           976,
+           0
+          ]
+         },
+         "vertexLayout": {
+          "$type": "GpuWrapApiVertexLayoutDesc",
+          "elements": {
+           "Elements": [
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 0,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Short4N",
+             "usage": "PS_Position",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 1,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Normal",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 2,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Dec4",
+             "usage": "PS_Tangent",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Color",
+             "usage": "PS_Color",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 3,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float16_2",
+             "usage": "PS_TexCoord",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_UShort2",
+             "usage": "PS_DestructionIndices",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 4,
+             "streamType": "ST_PerVertex",
+             "type": "PT_Float1",
+             "usage": "PS_MultilayerPaint",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 0
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 1
+            },
+            {
+             "$type": "GpuWrapApiVertexPackingPackingElement",
+             "streamIndex": 7,
+             "streamType": "ST_PerInstance",
+             "type": "PT_Float4",
+             "usage": "PS_InstanceTransform",
+             "usageIndex": 2
+            }
+           ]
+          },
+          "hash": 889811577,
+          "slotMask": 159,
+          "slotStrides": {
+           "Elements": [
+            8,
+            4,
+            8,
+            8,
+            8,
+            0,
+            0,
+            48
+           ]
+          }
+         }
+        },
+        "lodMask": 1,
+        "materialId": [],
+        "mergedRenderMask": 4103,
+        "numIndices": 6,
+        "numVertices": 4,
+        "renderMask": "MCF_RenderInScene",
+        "vertexFactory": 2
+       }
+      ],
+      "renderChunks": [],
+      "renderLODs": [
+       0
+      ],
+      "speedTreeWind": [],
+      "topology": [
+       {
+        "$type": "rendTopologyData",
+        "data": [],
+        "dataStride": 0,
+        "metadata": [],
+        "metadataStride": 0
+       }
+      ],
+      "topologyData": [],
+      "topologyDataStride": 0,
+      "topologyMetadata": [],
+      "topologyMetadataStride": 0,
+      "version": 20,
+      "vertexBufferSize": 1008
+     },
+     "renderBuffer": {
+      "BufferId": "1",
+      "Flags": 7471104,
+      "Bytes": "AYABgP9//38BgP9/AYD/fwGA/3//f/9/AYABgAGA/38AAAA8ADwAAAA8ADwAAAAA///3X//9/x////df//3/H///91///f8f///3X//9/x8AAAAAAAAAPAAAAAAAAAA8AAAAAAAAADwAAAAAAAAAPP9/wYP/Y/9//39BmoGQ/3//f0Ga/2P/f/9/wYOBkP9/AAAAPAA8AAAAPAA8AAAAAP//91///f8f///3X//9/x////df//3/H///91///f8fAAAAAAAAADwAAAAAAAAAPAAAAAAAAAA8AAAAAAAAADz/fwGc/2P/f/9/ALKBkP9//38Asv9j/3//fwGcgZD/fwAAADwAPAAAADwAPAAAAAD///df//3/H///91///f8f///3X//9/x////df//3/HwAAAAAAAAA8AAAAAAAAADwAAAAAAAAAPAAAAAAAAAA8/3+As39k/3//fwDKgY//f/9/AMp/ZP9//3+As4GP/38AAAA8ADwAAAA8ADwAAAAA///3X//9/x////df//3/H///91///f8f///3X//9/x8AAAAAAAAAPAAAAAAAAAA8AAAAAAAAADwAAAAAAAAAPP9/wMv/Y/9//3/A4YGP/3//f8Dh/2P/f/9/wMuBj/9/AAAAPAA8AAAAPAA8AAAAAP//91///f8f///3X//9/x////df//3/H///91///f8fAAAAAAAAADwAAAAAAAAAPAAAAAAAAAA8AAAAAAAAADz/f0Djf2T/f/9/wPmBj/9//3/A+X9k/3//f0DjgY//fwAAADwAPAAAADwAPAAAAAD///df//3/H///91///f8f///3X//9/x////df//3/HwAAAAAAAAA8AAAAAAAAADwAAAAAAAAAPAAAAAAAAAA8/3+A+39k/3//f8ARgY//f/9/wBF/ZP9//3+A+4GP/38AAAA8ADwAAAA8ADwAAAAA///3X//9/x////df//3/H///91///f8f///3X//9/x8AAAAAAAAAPAAAAAAAAAA8AAAAAAAAADwAAAAAAAAAPP9/ABN/ZP9//3/AKQGQ/3//f8Apf2T/f/9/ABMBkP9/AAAAPAA8AAAAPAA8AAAAAP//91///f8f///3X//9/x////df//3/H///91///f8fAAAAAAAAADwAAAAAAAAAPAAAAAAAAAA8AAAAAAAAADwAAMAsf2X/fwAAv3wBrv9/AAC/fH9l/38AAMAsAa7/fwAAADwAPAAAADwAPAAAAAD///df//3/H///91///f8f///3X//9/x////df//3/HwAAAAAAAAA8AAAAAAAAADwAAAAAAAAAPAAAAAAAAAA8AAAAAAAAAAAAAAAAAAAAAAIAAQAAAAAAAQADAAIAAQAAAAAAAQADAAIAAQAAAAAAAQADAAIAAQAAAAAAAQADAAIAAQAAAAAAAQADAAIAAQAAAAAAAQADAAIAAQAAAAAAAQADAAIAAQAAAAAAAQADAAIAAQAAAAAAAQADAA=="
+     }
+    }
+   },
+   "resourceVersion": 3,
+   "saveDateTime": "1048576",
+   "surfaceAreaPerAxis": {
+    "$type": "Vector3",
+    "X": 0.135136873,
+    "Y": 1.27986935e-17,
+    "Z": 0
+   },
+   "useRayTracingShadowLODBias": 0
+  },
+  "EmbeddedFiles": []
+ }
+}

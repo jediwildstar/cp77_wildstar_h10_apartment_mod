@@ -1,0 +1,82 @@
+{
+ "name": "medical_screen_05",
+ "kind": "16x9",
+ "image": "base/surfaces/textures/screens/medical/medical_screen_05.png",
+ "scroll": "base/surfaces/textures/screens/medical/masks/medical_screen_05_scroll.png",
+ "blink": "base/surfaces/textures/screens/medical/masks/medical_screen_05_blink.png",
+ "boxes": [
+  [
+   "red",
+   65,
+   133,
+   319,
+   413
+  ]
+ ],
+ "quads": [
+  [
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  [
+   0.0634765625,
+   0.193359375,
+   0.3115234375,
+   0.740234375,
+   0.001
+  ],
+  [
+   0.380859375,
+   0.197265625,
+   0.6025390625,
+   0.328125,
+   0.0005
+  ],
+  [
+   0.3203125,
+   0.224609375,
+   0.3642578125,
+   0.306640625,
+   0.00075,
+   0.5
+  ]
+ ],
+ "speeds": [
+  0.157
+ ],
+ "dirs": [
+  "vertical"
+ ],
+ "box_blink_speeds": [
+  1.122
+ ],
+ "spots": [
+  [
+   390,
+   344,
+   617,
+   411
+  ]
+ ],
+ "spot_blink_speeds": [
+  1.709
+ ],
+ "conceals": [
+  [
+   328,
+   355,
+   373,
+   397
+  ]
+ ],
+ "conceal_periods": [
+  4.994
+ ],
+ "conceal_frames": 2,
+ "conceal_hidden": 1,
+ "opts": {},
+ "still": []
+}

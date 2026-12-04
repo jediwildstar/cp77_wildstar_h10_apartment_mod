@@ -1,0 +1,403 @@
+{
+ "Header": {
+  "WolvenKitVersion": "8.17.0",
+  "WKitJsonVersion": "0.0.9",
+  "GameVersion": 2310,
+  "ExportedDateTime": "2026-11-17T00:00:00Z",
+  "DataType": "CR2W",
+  "ArchiveFileName": "jedi\\h10\\quest\\h10_cyberden.questphase"
+ },
+ "Data": {
+  "Version": 195,
+  "BuildVersion": 0,
+  "RootChunk": {
+   "$type": "questQuestPhaseResource",
+   "cookingPlatform": "PLATFORM_PC",
+   "graph": {
+    "HandleId": "0",
+    "Data": {
+     "$type": "questGraphDefinition",
+     "nodes": [
+      {
+       "HandleId": "1",
+       "Data": {
+        "$type": "questInputNodeDefinition",
+        "id": 0,
+        "socketName": {
+         "$type": "CName",
+         "$storage": "string",
+         "$value": "In1"
+        },
+        "sockets": [
+         {
+          "HandleId": "2",
+          "Data": {
+           "$type": "questSocketDefinition",
+           "connections": [],
+           "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "CutDestination"
+           },
+           "type": "CutDestination"
+          }
+         },
+         {
+          "HandleId": "3",
+          "Data": {
+           "$type": "questSocketDefinition",
+           "connections": [
+            {
+             "HandleId": "4",
+             "Data": {
+              "$type": "graphGraphConnectionDefinition",
+              "destination": {
+               "HandleId": "5",
+               "Data": {
+                "$type": "questSocketDefinition",
+                "connections": [
+                 {
+                  "HandleRefId": "4"
+                 },
+                 {
+                  "HandleId": "6",
+                  "Data": {
+                   "$type": "graphGraphConnectionDefinition",
+                   "destination": {
+                    "HandleRefId": "5"
+                   },
+                   "source": {
+                    "HandleId": "7",
+                    "Data": {
+                     "$type": "questSocketDefinition",
+                     "connections": [
+                      {
+                       "HandleId": "8",
+                       "Data": {
+                        "$type": "graphGraphConnectionDefinition",
+                        "destination": {
+                         "HandleId": "9",
+                         "Data": {
+                          "$type": "questSocketDefinition",
+                          "connections": [
+                           {
+                            "HandleRefId": "8"
+                           }
+                          ],
+                          "name": {
+                           "$type": "CName",
+                           "$storage": "string",
+                           "$value": "in_sit"
+                          },
+                          "type": "Input"
+                         }
+                        },
+                        "source": {
+                         "HandleRefId": "7"
+                        }
+                       }
+                      },
+                      {
+                       "HandleRefId": "6"
+                      }
+                     ],
+                     "name": {
+                      "$type": "CName",
+                      "$storage": "string",
+                      "$value": "Out"
+                     },
+                     "type": "Output"
+                    }
+                   }
+                  }
+                 }
+                ],
+                "name": {
+                 "$type": "CName",
+                 "$storage": "string",
+                 "$value": "In"
+                },
+                "type": "Input"
+               }
+              },
+              "source": {
+               "HandleRefId": "3"
+              }
+             }
+            }
+           ],
+           "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "Out"
+           },
+           "type": "Output"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "HandleId": "10",
+       "Data": {
+        "$type": "questPauseConditionNodeDefinition",
+        "id": 1,
+        "condition": {
+         "HandleId": "11",
+         "Data": {
+          "$type": "questFactsDBCondition",
+          "type": {
+           "HandleId": "12",
+           "Data": {
+            "$type": "questVarComparison_ConditionType",
+            "comparisonType": "Greater",
+            "factName": "jedi_h10_icetub_start",
+            "value": 0
+           }
+          }
+         }
+        },
+        "sockets": [
+         {
+          "HandleId": "13",
+          "Data": {
+           "$type": "questSocketDefinition",
+           "connections": [],
+           "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "CutDestination"
+           },
+           "type": "CutDestination"
+          }
+         },
+         {
+          "HandleRefId": "5"
+         },
+         {
+          "HandleId": "14",
+          "Data": {
+           "$type": "questSocketDefinition",
+           "connections": [
+            {
+             "HandleId": "15",
+             "Data": {
+              "$type": "graphGraphConnectionDefinition",
+              "destination": {
+               "HandleId": "16",
+               "Data": {
+                "$type": "questSocketDefinition",
+                "connections": [
+                 {
+                  "HandleRefId": "15"
+                 }
+                ],
+                "name": {
+                 "$type": "CName",
+                 "$storage": "string",
+                 "$value": "In"
+                },
+                "type": "Input"
+               }
+              },
+              "source": {
+               "HandleRefId": "14"
+              }
+             }
+            }
+           ],
+           "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "Out"
+           },
+           "type": "Output"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "HandleId": "17",
+       "Data": {
+        "$type": "questFactsDBManagerNodeDefinition",
+        "id": 2,
+        "type": {
+         "HandleId": "18",
+         "Data": {
+          "$type": "questSetVar_NodeType",
+          "factName": "jedi_h10_icetub_start",
+          "setExactValue": 1,
+          "value": 0
+         }
+        },
+        "sockets": [
+         {
+          "HandleId": "19",
+          "Data": {
+           "$type": "questSocketDefinition",
+           "connections": [],
+           "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "CutDestination"
+           },
+           "type": "CutDestination"
+          }
+         },
+         {
+          "HandleRefId": "16"
+         },
+         {
+          "HandleId": "20",
+          "Data": {
+           "$type": "questSocketDefinition",
+           "connections": [
+            {
+             "HandleId": "21",
+             "Data": {
+              "$type": "graphGraphConnectionDefinition",
+              "destination": {
+               "HandleId": "22",
+               "Data": {
+                "$type": "questSocketDefinition",
+                "connections": [
+                 {
+                  "HandleRefId": "21"
+                 }
+                ],
+                "name": {
+                 "$type": "CName",
+                 "$storage": "string",
+                 "$value": "In"
+                },
+                "type": "Input"
+               }
+              },
+              "source": {
+               "HandleRefId": "20"
+              }
+             }
+            }
+           ],
+           "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "Out"
+           },
+           "type": "Output"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "HandleId": "23",
+       "Data": {
+        "$type": "questFactsDBManagerNodeDefinition",
+        "id": 3,
+        "type": {
+         "HandleId": "24",
+         "Data": {
+          "$type": "questSetVar_NodeType",
+          "factName": "jedi_h10_icetub_state",
+          "setExactValue": 1,
+          "value": 1
+         }
+        },
+        "sockets": [
+         {
+          "HandleId": "25",
+          "Data": {
+           "$type": "questSocketDefinition",
+           "connections": [],
+           "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "CutDestination"
+           },
+           "type": "CutDestination"
+          }
+         },
+         {
+          "HandleRefId": "22"
+         },
+         {
+          "HandleRefId": "7"
+         }
+        ]
+       }
+      },
+      {
+       "HandleId": "26",
+       "Data": {
+        "$type": "questSceneNodeDefinition",
+        "id": 4,
+        "interruptionOperations": [],
+        "notAllowedToBeFrozen": 0,
+        "reapplyInterruptionOperationsAfterGameLoad": 0,
+        "sceneFile": {
+         "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "string",
+          "$value": "jedi\\h10\\scenes\\h10_ice_tub.scene"
+         },
+         "Flags": "Soft"
+        },
+        "sceneLocation": {
+         "$type": "scnWorldMarker",
+         "nodeRef": {
+          "$type": "NodeRef",
+          "$storage": "string",
+          "$value": "$/nif_origin/#nif_origin_origin"
+         },
+         "tag": {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "None"
+         },
+         "type": "NodeRef"
+        },
+        "syncToMusic": 0,
+        "sockets": [
+         {
+          "HandleId": "27",
+          "Data": {
+           "$type": "questSocketDefinition",
+           "connections": [],
+           "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "CutDestination"
+           },
+           "type": "CutDestination"
+          }
+         },
+         {
+          "HandleRefId": "9"
+         },
+         {
+          "HandleId": "28",
+          "Data": {
+           "$type": "questSocketDefinition",
+           "connections": [],
+           "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "out"
+           },
+           "type": "Output"
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "inplacePhases": [],
+   "phasePrefabs": []
+  },
+  "EmbeddedFiles": []
+ }
+}

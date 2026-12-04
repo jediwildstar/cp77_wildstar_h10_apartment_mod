@@ -1,0 +1,60 @@
+{
+ "name": "03_civil_generic_4x3_teste",
+ "kind": "4x3",
+ "image": "base/surfaces/textures/screens/generic/03_civil_generic_4x3_teste.png",
+ "scroll": "base/surfaces/textures/screens/generic/masks/03_civil_generic_4x3_teste_scroll_mask.png",
+ "blink": "base/surfaces/textures/screens/generic/masks/03_civil_generic_4x3_teste_blink.png",
+ "boxes": [
+  [
+   "green",
+   12,
+   89,
+   468,
+   416
+  ]
+ ],
+ "quads": [
+  [
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  [
+   0.0234375,
+   0.1875,
+   0.9140625,
+   0.826171875,
+   0.001
+  ],
+  [
+   0.755859375,
+   0.037109375,
+   0.86328125,
+   0.140625,
+   0.0005
+  ]
+ ],
+ "speeds": [
+  0.144
+ ],
+ "dirs": [
+  "horizontal"
+ ],
+ "box_blink_speeds": [
+  2.738
+ ],
+ "spots": [
+  [
+   387,
+   440,
+   442,
+   493
+  ]
+ ],
+ "spot_blink_speeds": [
+  2.678
+ ],
+ "still": []
+}

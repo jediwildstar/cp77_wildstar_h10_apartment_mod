@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------------------------------------
+# WolvenKit: packed output and editor state (WolvenKit recreates these)
+# ---------------------------------------------------------------------------------------------
+/packed/
+/GraphEditorStates/
+/.projectFiles/
+/layout.xml
+/install_log.xml
+
+# ---------------------------------------------------------------------------------------------
+# Python caches
+# ---------------------------------------------------------------------------------------------
+__pycache__/
+*.pyc
+
+# ---------------------------------------------------------------------------------------------
+# Screen tools (_dev/workbench): outputs that build.sh / the builder regenerate, and scratch
+# ---------------------------------------------------------------------------------------------
+# meshes with built screens put on them: apply_all.py rewrites these on every build
+/_dev/mesh_json/*.screens.mesh.json
+/_dev/service_computer_src/service_computer_b_animated.mesh.json
+# preview renders made by verify_screen_mesh.py
+/_dev/screens/preview/
+# old outputs the builder moved aside because a rebuild no longer uses them
+/_dev/_stale/
+# old texture-import staging folders
+/_dev/workbench/xbm_done/
+/_dev/workbench/xbm_out_*/
+# unused helper page
+/_dev/clipboard.html
+
+# ---------------------------------------------------------------------------------------------
+# Backups: ignored, EXCEPT the vanilla originals that the applied screens are built from
+# (applied_screens.json points at them - without them build.sh can't rebuild those meshes)
+# ---------------------------------------------------------------------------------------------
+/_dev/backups/*
+!/_dev/backups/*.original.mesh.json
+!/_dev/backups/*.gold_screen.mesh.json
+*.bak_*
+
+# ---------------------------------------------------------------------------------------------
+# Parked vanilla game files that the mod doesn't use (CDPR assets - keep them out of a public repo)
+# ---------------------------------------------------------------------------------------------
+/_dev/unused_vanilla_sectors/
+/_dev/unused_vanilla_copies/

@@ -1,0 +1,19 @@
+# Git on Windows (core.autocrlf=true) would check text files out with CRLF line endings.
+# The build tools run in a Linux shell: bash fails on CRLF scripts ($'\r': command not found),
+# so keep scripts LF everywhere.
+*.sh   text eol=lf
+*.py   text eol=lf
+
+# Game / editor binaries: never touch their bytes
+*.archive binary
+*.mesh    binary
+*.xbm     binary
+*.ent     binary
+*.app     binary
+*.mi      binary
+*.mt      binary
+*.mlmask  binary
+*.mlsetup binary
+*.streamingsector binary
+*.xcf     binary
+*.png     binary
